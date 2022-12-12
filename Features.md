@@ -115,9 +115,9 @@
 
 ### Keys on Mac VS. Windows
 
-### ⌥ (Option) - (Windows Ctrl)
+### `⌥ (Option) - (Windows Ctrl)`
 
-### ⌘ (Command) - ( Windows Alt)
+### `⌘ (Command) - ( Windows Alt)`
 
 
 
