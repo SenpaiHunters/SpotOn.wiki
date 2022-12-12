@@ -161,6 +161,105 @@
 
 ![SCR-20221212-ojw](https://user-images.githubusercontent.com/103985728/207038961-9149a56a-8903-48e3-9b07-dac034176323.png)
 
+# How to use the Spotify Web Player
+
+<details><summary>For the info, click me!</summary>
+<p> 
+      
+      If you want to reduce the number of apps you've installed on your PC, using the Spotify Web Player
+      on your browser is a convenient solution. You'll notice very few differences between the web player and the app. 
+      And if you enjoy streaming free music online, the web player works even if you have a free Spotify account.
+      
+      The Spotify Web Player is supported by Google Chrome, Mozilla Firefox, Microsoft Edge, and Opera.
+      
+      Access the Spotify Web Player
+      To access the Spotify Web Player, launch your favorite Internet browser and follow these steps:
+      - Go to the Spotify Browse page.
+      - Select Log In.
+      - If you don't have a Spotify account, select Sign Up and create an account using either an email or Facebook account.
+      - Enter your username and password and select Login. Or, select Log In With Facebook.
+      
+      
+      Spotify Web Player Home
+      Once you've logged into Spotify's Web Player you'll
+      see that it's a simple layout. The left pane lists your available options with the first four
+      being ones that you'll use the most. These are Search, Home, Your Library, and Recently Played.
+      
+      
+      The Home page gives a broad look at all of the main options. Here you'll find:
+      Quick links at the top to Featured, Podcasts, Charts, Genres, New Releases, and Discover.
+      Suggested music based on your listening history.
+      Your recently played music.
+      "More Like" sections with specific artists related to your music tastes.
+      Themed suggestions based on the day of the week or special holidays.
+      Top music lists.
+      The Home page is customized based on your listening behavior, so you may see more or fewer options than listed above.
+      
+      
+      Spotify Search
+      If you know what you're looking for then choose this option. 
+      Once you do this, a text box displays at the top of the screen. Enter your search
+      phrase to find the music you want. 
+      This can be an artist's name, the title of a song or album, a playlist, or even a music genre. Once you start
+      typing, a list of results displays. 
+      Select a result from the list to start listening. 
+      The results page is categorized into useful sections 
+      such as Artists, Albums, Playlists, Podcasts, Episodes, and more.
+      
+      
+      Your Spotify Library
+      The Your Library section of the Spotify Web Player displays an overview of all
+      of the music you've listened to or saved. These are organized into
+      Playlists, Songs, Albums, Artists, and Podcasts, with quick links at the top. 
+      If you want to customize your own playlist, select New Playlist in the
+      upper right corner of the screen. Spotify recommends music based on your playlist title.
+      Add music in the Create Playlist screen, or just add music
+      as you browse Spotify and listen to music.
+
+      Discover New Music
+      Spotify is also a music recommendation service, and this option provides a great way to discover new music.
+
+      The results you see are suggestions that Spotify thinks you might like.
+      These are based on various factors including the type of music you've been listening to. 
+      Tracks are also listed if they are currently popular and fit into the genres of music you listen to.
+
+
+      Stream Music With Spotify Web Player
+      There are a lot of features tucked deep into the web app. These are almost identical to the desktop app. 
+      To find these, just look for the More menu (the three dot icons) beside playlists or individual tracks.
+
+
+
+      Start Radio: Launches a special Spotify Web Player 
+      feature and plays songs related to the artist, playlist, or song you launched it from.
+      Save to Your Library: Stores the song in your library for easy access later.
+      Add to Queue: Lines up individual tracks in the order you want to listen to them.
+      Add to Playlist: Quickly saves tracks to any of your playlists.
+      Copy Song Link: Shares the track to friends on social media or in an email.
+      Play Music Using the Spotify Web Player Hotkeys
+      One thing you may miss when you switch to the Spotify Web Player is that many 
+      keyboard hotkeys that worked in the desktop app won't work in the web
+      player. However, by installing the Spotify Web Player Hotkeys extension, 
+      you can still control song play with your keyboard with the following controls. 
+      (Refer above)
+
+      
+      
+      Other Benefits of the Spotify Web Player
+      If you aren't convinced yet that streaming music with the Spotify Web Player doesn't 
+      detract from your music listening experience, consider all of
+      the extra benefits that this offers.
+      
+      Save PC resources: The desktop Spotify client launches on start-up and uses system resources. 
+      Avoid the clutter and CPU usage by uninstalling the
+      desktop client and using the web player instead.
+      Listening to music should be a hassle-free experience. 
+      With the features that the Spotify Web Player offers, there's really no reason to use the
+      desktop client.
+      
+      
+</p>
+</details>
 
 
 ### More to come at a later date!!!
