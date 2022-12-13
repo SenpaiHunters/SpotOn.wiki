@@ -1,7 +1,7 @@
 # Please download one of the three files.
 
 
-### For more information, check out the 'features' tab.
+### For more information, check out the [features](https://github.com/SenpaiHunters/SpotOn/wiki/Features) tab.
 
 [SpotOn V 0.5](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn) | [SpotOn - Menu bar not hidden](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn%20-%20Non%20hidden%20menu%20bar.js) | [SpotOn Lightweight](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn%20Lightweight.js)
 
