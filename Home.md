@@ -1,6 +1,6 @@
 # Welcome to the SpotOn wiki!
 
-[Features](https://github.com/SenpaiHunters/SpotOn/wiki/Features) | [Download & Installation Guide](https://github.com/SenpaiHunters/SpotOn/wiki/Download) | [Support me](https://github.com/SenpaiHunters/SpotOn/wiki/Donate-&-Support)
+[Features](https://github.com/SenpaiHunters/SpotOn/wiki/Features) | [Download & Installation Guide](https://github.com/SenpaiHunters/SpotOn/wiki/Download-&-Install-Guide) | [Support me](https://github.com/SenpaiHunters/SpotOn/wiki/Donate-&-Support)
 
 
 
