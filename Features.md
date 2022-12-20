@@ -1,10 +1,62 @@
 # What does SpotOn look like?
 
 
-### Spotify - SpotOn - Overhaul
+***
 
 
-# SpotOn
+# Full feature list
+       - For more information, there will be more added on drop down, and labeled images if you scroll further 
+
+- Animations!
+  - This one is fun
+  - Includes a animation when hovering over a song
+  - Added some fun spinning albums 
+    - When first loading the page, the album art of what's playing will spin, and when loading to 'Liked Songs' it will spin
+  - Skipping animation
+     - Maybe more to come?
+- A new font
+  - Might look different on some browsers
+- A bolded/more prominent menu bar
+  - This is now moved out, rounded, and has the album art inside (spacing is 7.5px all sides), and a pink haze for increased readability.
+- Redesigned Now Playing Bar
+  - We have a non hidden menu bar, and a hidden bar out too!
+- A changeable time to the right of the progress bar 
+  - To invoke it, simply click it, you'll see the total song time, and remaining time
+- A blurred backdrop 
+  - This matches the album art, whatever is displayed will be blurred and mirrored to everything! 
+  - Including the 'Profile' drop down, Right-Click Menu, Hotkeys, ETC!
+  - Fades when skipping
+- Auto lyric search on Genius 
+  - Currently Spotify was removed this feature, I'm working on a fix that doesn't break SpotOn...
+- Copy track info
+  - Right click on a song, the press copy
+- Rainbow controls 
+  - Affected buttons - Full screen, lyrics, like song, queue, devices, volume, PiP, repeat, and shuffle.
+   - 'Liked Songs' love heart now glows to match the bottom controls
+    - Added a new line to make all icons in the Now Playing Bar to be rainbow can be helpful when installing another extension alongside SpotOn (Whatever that may be)
+- When hovering over 'Liked Songs' or any 'Album' the colour will now be pink 
+  - This gets updated every new release to a new colour!
+- Removed the Spotify Logo
+- Removed 'install' app 
+  - above album cover
+- Removed podcasts
+- Removal of the bottom content bar 
+  - Which hosts the social links of Spotify
+- Capitalisation of the first letter
+- Misc performance and bugs fixes
+  - Mainly skip speeds, shuffle and repeat having less lag.
+- Increased site wide readability
+  - Notably on Lyrics, and bigger text like 'Liked Songs' 
+- Addition of Hotkeys 
+  - (Press 'Shift + ?' to invoke) 
+  - For a list of Hotkeys, please look at the below images.
+
+
+- More to come soon!
+
+
+
+***
 
 
 ### Dark background
