@@ -1,9 +1,3 @@
-# What does SpotOn look like?
-
-
-***
-
-
 # Full feature list
        - For more information, there will be more added on drop down, and labeled images if you scroll further 
 
@@ -58,13 +52,33 @@
 
 ***
 
+# What does SpotOn look like?
+
+
+
+### Before
+
+![Before](https://user-images.githubusercontent.com/103985728/208671783-99290704-f059-4227-970b-cf7b6f827879.jpeg)
+
+
+
+### After
+
+![After](https://user-images.githubusercontent.com/103985728/208671771-172925eb-ceb2-4fc4-877f-6e6c5e9e6f34.jpeg)
+
+
+
+***
 
 ### Dark background
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/103985728/199708466-672d4a1d-8d0d-4c73-955a-4c47f8ccb63c.png">
+![Dark background](https://user-images.githubusercontent.com/103985728/208670050-7a41b507-f882-4619-8af0-82ba70afc522.jpeg)
+
 
 
 ### Light background
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/103985728/199708535-1df07bab-a09d-44fe-be75-a5876d71a702.png">
+![Light background](https://user-images.githubusercontent.com/103985728/208670068-86b0267b-8032-45a8-b7ea-3981ef0285fe.jpeg)
+
+
 
 
 
@@ -81,11 +95,32 @@
 ![Hidden menu bar with total time](https://user-images.githubusercontent.com/103985728/196182656-23e6d4e0-390e-4b9a-b4f6-4d631d4218b8.png)
 
 
+### How do Lyrics look?
+<img width="1440" alt="Lyrics 1" src="https://user-images.githubusercontent.com/103985728/208670607-d4d6914e-4da9-4859-8a2c-f4d23b16866b.png">
+<img width="1440" alt="Lyrics 2" src="https://user-images.githubusercontent.com/103985728/208670628-7a2b6b81-a425-4035-9b16-a1c3d072eec8.png">
+
+### Profile Menu
+
+![User menu](https://user-images.githubusercontent.com/103985728/208670988-4846aa58-37c7-4e89-ac7a-c9d748fdca4e.jpeg)
+
+
+### Homescreen
+
+![Homescreen](https://user-images.githubusercontent.com/103985728/208671196-40d83d5d-3242-46b6-8fb9-f461e126ffe8.jpeg)
+
+
+### Full menu
+
+![Full menu](https://user-images.githubusercontent.com/103985728/208672017-236692fe-ee50-45b0-a4d9-6fab800fb236.jpeg)
+
+
+### Keyboard Shortcuts
+
+![Keyboard shortcuts](https://user-images.githubusercontent.com/103985728/208672133-a6ecbb86-dbb6-42d4-953e-c8ef20f8c59a.jpeg)
 
 
 
-# SpotOn non hidden menu bar
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/103985728/199707792-a5351e83-9e06-4c5a-b382-5fd6ff16f4f1.png">
+
 
 
 # SpotOn featues?!
