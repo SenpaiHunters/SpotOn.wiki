@@ -20,6 +20,8 @@
   - This matches the album art, whatever is displayed will be blurred and mirrored to everything! 
   - Including the 'Profile' drop down, Right-Click Menu, Hotkeys, ETC!
   - Fades when skipping
+- Rounded album covers
+  - All album covers now are rounded by 10px!
 - Auto lyric search on Genius 
   - Currently Spotify was removed this feature, I'm working on a fix that doesn't break SpotOn...
 - Copy track info
