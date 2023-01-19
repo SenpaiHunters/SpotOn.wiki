@@ -3,52 +3,66 @@
 
 - Animations!
   - This one is fun
-  - Includes a animation when hovering over a song
+  - An animation when hovering over a song
   - Added some fun spinning albums 
-    - When first loading the page, the album art of what's playing will spin, and when loading to 'Liked Songs' it will spin
+    - All TOP album covers spin when loading into a playlist(s). 
   - Skipping animation
-     - Maybe more to come?
-- A new font
-  - Might look different on some browsers
-- A bolded/more prominent menu bar
-  - This is now moved out, rounded, and has the album art inside (spacing is 7.5px all sides), and a pink haze for increased readability.
-- Redesigned Now Playing Bar
-  - We have a non hidden menu bar, and a hidden bar out too!
-- A changeable time to the right of the progress bar 
-  - To invoke it, simply click it, you'll see the total song time, and remaining time
+  - Pause animation
+  - Hover animation
+  - Playlist (batch) hover animation
+  - Album art (hover - library) animation
+- A new font (Akronim)
+  - Might look different on some browsers (Photos from Chrome as that's the main browser i use)
+  - You can use anything you please! Just get it to work on Spotify... It took me a while to find one.
+- An updated Nav Bar (previously written as Menu bar)
+  - This is now pushed out, rounded, and has the album art inside (spacing is 7.5px all sides), and a pink haze (rgba(255,192,203,0.1)) for increased readability (instead of solid black), rainbow controls as mentioned above, hover animations, and quick hotkey access.
+- Updated Now Playing Bar (NPB)
+  - 2 version of SpotOn are out, 'SpotOn' normally hides the bottom NPB, however, there is another version of SpotOn that has the bar permanent. 
+  - The changes are as follows, size is variable depending on display size (bigger display = bigger bar), rounded corners, black haze, full rainbow controls, smaller album art, full black haze along the sides to blend the bar, and is made smaller, as originally there is no need for that MASSIVE size!
+- A variable time
+  - To invoke it, simply click the song time, when pressed you'll see the total song time, and remaining time.
 - A blurred backdrop 
   - This matches the album art, whatever is displayed will be blurred and mirrored to everything! 
-  - Including the 'Profile' drop down, Right-Click Menu, Hotkeys, ETC!
+  - Including the 'Profile' drop down, Right-Click Menu, Hotkeys, basically EVERYTHING!
   - Fades when skipping
-- Rounded album covers
-  - All album covers now are rounded by 10px!
+  - Blur of 20px (can be increased or decreased)
+- Rounded album art covers
+  - All album art covers now are rounded by 10px!
+  - This includes all song cover arts, and album cover arts, EVERYTHING.
 - Auto lyric search on Genius 
-  - Currently Spotify was removed this feature, I'm working on a fix that doesn't break SpotOn...
+  - Currently buggy, but now works again!
+  - *Guide below*
 - Copy track info
-  - Right click on a song, the press copy
+  - Right click on a song, the press copy.
 - Rainbow controls 
-  - Affected buttons - Full screen, lyrics, like song, queue, devices, volume, PiP, repeat, and shuffle.
+  - Affected buttons - Full screen, lyrics, like song, queue, devices, volume, PiP, repeat, and shuffle, if the song is liked or not, right side '...' menu, home, search, my library, dropdown menus, & audio icon on playlists. (Maybe more to come?)
    - 'Liked Songs' love heart now glows to match the bottom controls
     - Added a new line to make all icons in the Now Playing Bar to be rainbow can be helpful when installing another extension alongside SpotOn (Whatever that may be)
-- When hovering over 'Liked Songs' or any 'Album' the colour will now be pink 
-  - This gets updated every new release to a new colour!
+- When hovering over anything it will now have an animation and appear as a rainbow colour!
+  - This matches the rainbow controls above.
 - Removed the Spotify Logo
 - Removed 'install' app 
-  - above album cover
-- Removed podcasts
+  - above album art cover -- In Nav Bar
+- Removed podcasts -- Can still be found in 'Your Library'
 - Removal of the bottom content bar 
   - Which hosts the social links of Spotify
+  - And just random unneeded things
 - Capitalisation of the first letter
+  - Site wide, however, excludes songs (those in a playlist or liked songs -- etc)
 - Misc performance and bugs fixes
-  - Mainly skip speeds, shuffle and repeat having less lag.
+  - Mainly skip speeds, shuffle and repeat having less lag, faster hotkey access.
+  - Faster searching speeds
 - Increased site wide readability
   - Notably on Lyrics, and bigger text like 'Liked Songs' 
 - Addition of Hotkeys 
   - (Press 'Shift + ?' to invoke) 
-  - For a list of Hotkeys, please look at the below images.
+  - For a list of Hotkeys, please look at the below images. (or do that Hotkey)
+  - It's smart it'll work out what system you use and show Hotkeys according to system.
+    - What i mean by this is for Mac it'll show 'command' instead of 'windows' and vice versa. 
 
 
-- More to come soon!
+- More to come soon! (hopefully...)
+- Redoing all the code .... just to make it faster and more pretty... and bug fixes...
 
 
 
