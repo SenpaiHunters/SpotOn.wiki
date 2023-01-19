@@ -2,7 +2,6 @@
        - For more information, there will be more added on drop down, and labeled images if you scroll further 
 
 - Animations!
-  - This one is fun
   - An animation when hovering over a song
   - Added some fun spinning albums 
     - All TOP album covers spin when loading into a playlist(s). 
@@ -12,37 +11,35 @@
   - Playlist (batch) hover animation
   - Album art (hover - library) animation
 - A new font (Akronim)
-  - Might look different on some browsers (Photos from Chrome as that's the main browser i use)
-  - You can use anything you please! Just get it to work on Spotify... It took me a while to find one.
+  - It may seem differently in other browsers (Photos from Chrome as that is the primary browser I use) - You may use anything you like! Just make it work on Spotify... It took me some time to find one.
 - An updated Nav Bar (previously written as Menu bar)
-  - This is now pushed out, rounded, and has the album art inside (spacing is 7.5px all sides), and a pink haze (rgba(255,192,203,0.1)) for increased readability (instead of solid black), rainbow controls as mentioned above, hover animations, and quick hotkey access.
+  - This is now pulled out, rounded, and has the album image within (space is 7.5px across both sides), as well as a pink haze (rgba(255,192,203,0.1)) for enhanced readability (rather than solid black), rainbow controls, hover animations, and convenient hotkey access.
 - Updated Now Playing Bar (NPB)
-  - 2 version of SpotOn are out, 'SpotOn' normally hides the bottom NPB, however, there is another version of SpotOn that has the bar permanent. 
-  - The changes are as follows, size is variable depending on display size (bigger display = bigger bar), rounded corners, black haze, full rainbow controls, smaller album art, full black haze along the sides to blend the bar, and is made smaller, as originally there is no need for that MASSIVE size!
+  - There are two versions of SpotOn available. 'SpotOn' generally conceals the bottom NPB, however there is another version of SpotOn that has the bar always visible.. 
+  - The modifications are as follows: size is variable depending on display size (bigger display = bigger bar), rounded corners, black haze, full rainbow controls, smaller album art, full black haze along the sides to blend the bar, and is made smaller, as there was no need for that MASSIVE size originally!
 - A variable time
-  - To invoke it, simply click the song time, when pressed you'll see the total song time, and remaining time.
+  - To utilise it, simply click the song time; you'll then see the whole song time OR the remaining time. (Neither will be displayed at the same time.)
 - A blurred backdrop 
-  - This matches the album art, whatever is displayed will be blurred and mirrored to everything! 
-  - Including the 'Profile' drop down, Right-Click Menu, Hotkeys, basically EVERYTHING!
-  - Fades when skipping
-  - Blur of 20px (can be increased or decreased)
+  - This corresponds to the album art; whatever is presented will be blurred and mirrored!
+  - This includes the 'Profile' drop down, the Right-Click Menu, Hotkeys, and pretty much everything!
+  - Fades while skipping - 20px blur (can be increased or decreased)
 - Rounded album art covers
-  - All album art covers now are rounded by 10px!
-  - This includes all song cover arts, and album cover arts, EVERYTHING.
+  - All album art covers are now 10px rounded!
+  - This covers ALL song cover artworks and album cover arts, in other words, EVERYTHING.
 - Auto lyric search on Genius 
   - Currently buggy, but now works again!
   - *Guide below*
 - Copy track info
-  - Right click on a song, the press copy.
+  - Select "Copy" when you right-click on a song. 
 - Rainbow controls 
   - Affected buttons - Full screen, lyrics, like song, queue, devices, volume, PiP, repeat, and shuffle, if the song is liked or not, right side '...' menu, home, search, my library, dropdown menus, & audio icon on playlists. (Maybe more to come?)
    - 'Liked Songs' love heart now glows to match the bottom controls
     - Added a new line to make all icons in the Now Playing Bar to be rainbow can be helpful when installing another extension alongside SpotOn (Whatever that may be)
-- When hovering over anything it will now have an animation and appear as a rainbow colour!
-  - This matches the rainbow controls above.
+- When you hover over something, it now has an animation, is underlined, bolded, and turns a rainbow colour!
+  - This corresponds to the rainbow controls mentioned above.
 - Removed the Spotify Logo
 - Removed 'install' app 
-  - above album art cover -- In Nav Bar
+  - Above album art cover -- In Nav Bar
 - Removed podcasts -- Can still be found in 'Your Library'
 - Removal of the bottom content bar 
   - Which hosts the social links of Spotify
@@ -50,15 +47,17 @@
 - Capitalisation of the first letter
   - Site wide, however, excludes songs (those in a playlist or liked songs -- etc)
 - Misc performance and bugs fixes
-  - Mainly skip speeds, shuffle and repeat having less lag, faster hotkey access.
-  - Faster searching speeds
+  - Skip speeds, shuffle, and repeat have less latency and hotkey access is quicker.
+  - Quicker loading times and search times (with SpotOn accessed)
 - Increased site wide readability
-  - Notably on Lyrics, and bigger text like 'Liked Songs' 
+  - Particularly on lyrics and larger content such as "Liked Songs" or "Lyrics."
+- Lyrics
+  - Now, the lyrics will be the appropriate size and fit what is being displayed. Smaller words will take up less screen space, while larger lyrics will fill entire the page. Enjoy ❤️ 
 - Addition of Hotkeys 
   - (Press 'Shift + ?' to invoke) 
-  - For a list of Hotkeys, please look at the below images. (or do that Hotkey)
-  - It's smart it'll work out what system you use and show Hotkeys according to system.
-    - What i mean by this is for Mac it'll show 'command' instead of 'windows' and vice versa. 
+  - Please see the photos below for a list of Hotkeys. (Alternatively, use the aforementioned Hotkey)
+  - It's clever; it'll figure out what system you're using and display Hotkeys accordingly.
+    - This means that on a Mac, 'command' will appear instead of 'windows,' and vice versa.
 
 
 - More to come soon! (hopefully...)
