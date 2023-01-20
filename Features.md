@@ -38,9 +38,10 @@
 - When you hover over something, it now has an animation, is underlined, bolded, and turns a rainbow colour!
   - This corresponds to the rainbow controls mentioned above.
 - Removed the Spotify Logo
-- Removed 'install' app 
+- Removed 'Install' app 
   - Above album art cover -- In Nav Bar
 - Removed podcasts -- Can still be found in 'Your Library'
+- Removed 'Upgrade' button in top menu -- Can be found under profile still.
 - Removal of the bottom content bar 
   - Which hosts the social links of Spotify
   - And just random unneeded things
