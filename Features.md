@@ -1,5 +1,15 @@
 # Full feature list
-       - For more information, there will be more added on drop down, and labeled images if you scroll further 
+     - More information will be added to the drop down menu, as well as tagged photos, as you go farther.
+
+*** 
+
+
+### This page has the full SpotOn features list + Images along.
+More will be added as they become available, and this page will be updated accordingly.
+There are no formal update times, I hope every month or so, but I've run out of things that work with Spotify, however I'm continuously experimenting with new stuff! Nonetheless, bug patches will be supplied when a bug is discovered; I am a lone developer, so please excuse the slow rates!
+
+
+*** 
 
 - Animations!
   - An animation when hovering over a song
@@ -45,8 +55,12 @@
 - Removal of the bottom content bar 
   - Which hosts the social links of Spotify
   - And just random unneeded things
-- Capitalisation of the first letter
-  - Site wide, however, excludes songs (those in a playlist or liked songs -- etc)
+- Removed which device Spotify is streaming too
+  - Only the bottom bar, as it was unneeded, and had bad visitability.
+    - If requested I'll put it back in.  
+- The initial letter will be capitalised.
+- What I mean is that instead of "I wish [...] without," it will now be "I wish [...] Without" in the lyrics.
+- Site-wide excluding songs (those on a playlist or liked tracks, for example) - Try it before you hate it; once you're used to it, it's difficult to go back.
 - Misc performance and bugs fixes
   - Skip speeds, shuffle, and repeat have less latency and hotkey access is quicker.
   - Quicker loading times and search times (with SpotOn accessed)
@@ -54,6 +68,7 @@
   - Particularly on lyrics and larger content such as "Liked Songs" or "Lyrics."
 - Lyrics
   - Now, the lyrics will be the appropriate size and fit what is being displayed. Smaller words will take up less screen space, while larger lyrics will fill entire the page. Enjoy ❤️ 
+  - Lyrics may now be copied (or highlight them — you could not copy lyrics before V 0.5 and below)
 - Addition of Hotkeys 
   - (Press 'Shift + ?' to invoke) 
   - Please see the photos below for a list of Hotkeys. (Alternatively, use the aforementioned Hotkey)
