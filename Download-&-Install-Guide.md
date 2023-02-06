@@ -3,7 +3,11 @@
 
 ### For more information, check out the [features](https://github.com/SenpaiHunters/SpotOn/wiki/Features) tab.
 
-[SpotOn V 0.5](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn) | [SpotOn - Menu bar not hidden](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn%20-%20Non%20hidden%20menu%20bar.js) | [SpotOn Lightweight](https://downgit.github.io/#/home?url=https://github.com/SenpaiHunters/SpotOn/blob/Main/SpotOn%20Lightweight.js)
+NOTICE: I have been using downgit, however, as of 6/2/23 have got a "Attackers on downgit.github.io might attempt to trick you into installing programs that harm your browsing experience (for example, by changing your homepage or showing extra ads on sites that you visit).
+Google Safe Browsing recently found harmful programs on downgit.github.io.
+If you understand the risks to your security, you may visit this site before the harmful programs have been removed."
+
+As of now, i will not be using downgit and will look at other options! Thank you for your understanding. 
 
 # Installation Guide
 
