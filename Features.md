@@ -27,6 +27,8 @@ There are no formal update times, I hope every month or so, but I've run out of 
 - Updated Now Playing Bar (NPB)
   - There are two versions of SpotOn available. 'SpotOn' generally conceals the bottom NPB, however there is another version of SpotOn that has the bar always visible.. 
   - The modifications are as follows: size is variable depending on display size (bigger display = bigger bar), rounded corners, black haze, full rainbow controls, smaller album art, full black haze along the sides to blend the bar, and is made smaller, as there was no need for that MASSIVE size originally!
+- Hide the Nav Bar!
+  - This is very simple, just move the cursor next to the edge of the nav bar and click your mouse, it hides! To unhide it, repress the line that shows up!
 - A variable time
   - To utilise it, simply click the song time; you'll then see the whole song time OR the remaining time. (Neither will be displayed at the same time.)
 - A blurred backdrop 
@@ -124,6 +126,17 @@ There are no formal update times, I hope every month or so, but I've run out of 
 
 
 ![Hidden menu bar with total time](https://user-images.githubusercontent.com/103985728/196182656-23e6d4e0-390e-4b9a-b4f6-4d631d4218b8.png)
+
+
+# Hide the Nav Bar
+
+
+
+https://user-images.githubusercontent.com/103985728/221404396-20eecdd2-1221-42b7-9e88-13faa5121f89.mp4
+
+
+- Sorry it's a link, I don't know how to imbed mp4 files on Github. 
+
 
 
 ### How do Lyrics look?
