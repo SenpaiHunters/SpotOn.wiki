@@ -1,0 +1,87 @@
+
+    <h2>SpotOn Chrome Extension Feature List:</h2>
+
+    <h3>1. Custom Settings (10):</h3>
+    <ul>
+        <li>Users can customize various aspects of the extension to tailor it to their preferences.</li>
+        <li>More to come at a later date</li>
+    </ul>
+
+    <h3>2. Custom Toggles (57+):</h3>
+    <ul>
+        <li>Over 57 customizable toggles to enable or disable specific features within the extension.</li>
+    </ul>
+
+    <h3>3. Inbuilt Theme Selector:</h3>
+    <ul>
+        <li>Offers users a choice of 7 pre-designed themes to change the extension's appearance.</li>
+        <li><strong>Album Art Theme:</strong> Features a custom album art theme that synchronizes with the currently playing music or album art.</li>
+    </ul>
+
+    <h3>4. Full Inbuilt Color Picker:</h3>
+    <ul>
+        <li>Allows users to pick colors with an integrated color picker tool.</li>
+        <li>Automatically converts selected colors from HEX to RGB/RGBA/HSL formats.</li>
+        <li>Option to copy the currently selected color value.</li>
+        <li>Color visualizer for real-time preview.</li>
+    </ul>
+
+    <h3>5. Color History:</h3>
+    <ul>
+        <li>Keeps a history of all previously picked colors.</li>
+        <li>Users can view, recopy, or remove color values from the list.</li>
+        <li>Displays the total number of saved colors.</li>
+    </ul>
+
+    <h3>6. Extension-Wide Color Mode:</h3>
+    <ul>
+        <li>Lets users switch between dark and light color modes.</li>
+        <li>Automatically updates the color theme on all pages.</li>
+        <li>Remembers the user's preferred setting.</li>
+    </ul>
+
+    <h3>7. Color Options:</h3>
+    <ul>
+        <li>Includes an inbuilt HEX converter.</li>
+        <li>Offers a gradient generator for custom linear gradients with 14 presets and 8 directions to choose from.</li>
+        <li>Users can copy both HEX-converted colors and gradient colors.</li>
+        <li>Provides color visualization for both types.</li>
+    </ul>
+
+    <h3>8. CSS Validator:</h3>
+    <ul>
+        <li>Allows users to input links, colors, or names to validate their correctness.</li>
+        <li>Provides feedback or logs errors for incorrect inputs.</li>
+    </ul>
+
+    <h3>9. Help Page:</h3>
+    <ul>
+        <li>Offers a comprehensive guide for users on first install.</li>
+        <li>Includes visual aids such as pictures and indicators to assist users in navigating SpotOn.</li>
+    </ul>
+
+    <h3>10. Search Bar on Settings:</h3>
+    <ul>
+        <li>Includes a search bar within settings for easier navigation and quick access to specific options or toggles.</li>
+    </ul>
+
+    <h3>11. Local Data Storage:</h3>
+    <ul>
+        <li>Ensures all user data is saved on the device, with no information exported to external servers for privacy.</li>
+    </ul>
+
+    <h3>12. Development Framework:</h3>
+    <ul>
+        <li>Provides a framework for users to expand and customize the extension according to their needs.</li>
+    </ul>
+
+    <h3>13. Hotkey Support:</h3>
+    <ul>
+        <li>Offers full hotkey support for functions like skipping tracks, liking songs, etc.</li>
+        <li>Hotkeys are fully customizable by the user.</li>
+    </ul>
+
+    <h3>14. Additional Features:</h3>
+    <ul>
+        <li>Any other features not listed but integral to the extension's functionality.</li>
+    </ul>
