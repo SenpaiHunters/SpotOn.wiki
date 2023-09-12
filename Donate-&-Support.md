@@ -1,25 +1,17 @@
 # Socials and Support
 
 
-### [Support on Discord](https://discord.gg/pjNn2M22ct)
-    - If you need help, join the Discord and Ping me. (@SenpaiHunters)
+**Support Me ❤️**
 
+If you'd like to contribute:
 
-### [Buy me a coffee](https://www.buymeacoffee.com/KamiAMVS)
+- **Patreon**: Exclusive perks and rewards await. [Support on Patreon](https://www.patreon.com/Kami_YT)
 
-### [Patreon](https://www.patreon.com/Kami_YT)
+- **Ko-fi**: Fuel my creativity with a coffee. [Buy Me a Coffee](https://ko-fi.com/kamiyt)
 
+- **Buy Me a Coffee**: Show your support here. [Buy Me a Coffee](https://buymeacoffee.com/KamiAMVS)
 
-### [YouTube](https://www.youtube.com/channel/UCzSgmjr--CdIPmdkdiLRNow)
-    - I create AMVs on YouTube, they're pretty cool if i don't say so myself
+- **YouTube**: Subscribe for the latest content. [@Kami_YT](https://www.youtube.com/@Kami_YT)
 
-
-### [Instagram](https://www.instagram.com/yt_kami_/?hl=en&theme=dark)
-    - I don’t know, it's another script i made, InstaHaul so i added Instagram here....
-
-### [Another code by me, InstaHaul](https://github.com/SenpaiHunters/InstaHaul)
-
-### [Spotify Playlist](https://open.spotify.com/playlist/0qNgbzAW1pFdr1E0LvOaMQ)
-    - My music taste is weird, but here's a list!
-
+- **Discord**: Join the community. [Join Discord](https://discord.gg/9hqVqYDpj3)
 
